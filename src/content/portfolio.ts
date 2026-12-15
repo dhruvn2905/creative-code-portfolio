@@ -6,12 +6,12 @@ export const profile = {
   tagline: "I build machines that sense, think and move.",
   about:
     "I'm a student fascinated by robotics, embedded systems and AI. As a robotics intern I work on motion control, sensors and getting real hardware to behave in the real world.",
-  email: "you@example.com",
+  email: "dhruv.nalawade29@gmail.com",
   links: [
-    { label: "GitHub", url: "https://github.com/" },
-    { label: "LinkedIn", url: "https://linkedin.com/" },
+    { label: "GitHub", url: "https://github.com/dhruvn2905" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/dhruv-nalawade-441939418/" },
   ],
-  skills: ["C++", "Python", "ROS 2", "Arduino", "OpenCV", "CAD", "Raspberry Pi", "PID control"],
+  skills: ["C++", "Python", "Arduino", "Solid Edge", "Artist", "Badminton"],
 };
 
 // Each project becomes a planet orbiting the core. Add, remove or change freely.
