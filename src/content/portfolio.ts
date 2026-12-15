@@ -17,8 +17,8 @@ export const profile = {
 // Each project becomes a planet orbiting the core. Add, remove or change freely.
 export const projects = [
   { title: "Line-Following Robot", year: "2025", color: "#5eead4", description: "A PID-tuned robot that follows tracks at speed using an IR sensor array.", tags: ["C++", "Arduino", "PID"] },
-  { title: "Robotic Arm Vision", year: "2025", color: "#f472b6", description: "A 4-axis arm that spots colored objects with OpenCV and picks them up.", tags: ["Python", "OpenCV", "Servos"] },
-  { title: "Autonomous Rover", year: "2026", color: "#fbbf24", description: "Internship project: a ROS 2 rover that maps a room and avoids obstacles.", tags: ["ROS 2", "LiDAR", "SLAM"] },
-  { title: "Gesture Glove", year: "2024", color: "#a78bfa", description: "A glove with flex sensors that controls a robot hand wirelessly.", tags: ["ESP32", "Sensors"] },
+  { title: "Marvelous of Pipe Angiography (The Unclogger)", year: "2025", color: "#f472b6", description: "A remote-controlled device that can be sent into a pipeline to clean it up from the inside.", tags: ["Robotics", "Remote control", "Pipelines"] },
+  { title: "Badminton Player", year: "2026", color: "#fbbf24", description: "Off the workbench and on the court: I play badminton.", tags: ["Sport", "Badminton"] },
+  { title: "Artist", year: "2024", color: "#a78bfa", description: "Sketching, and physical art made out of cans and other found materials.", tags: ["Sketching", "Physical art", "Upcycling"] },
   { title: "Drone Telemetry", year: "2026", color: "#60a5fa", description: "Live flight data dashboard streamed from a quadcopter flight controller.", tags: ["Python", "MAVLink"] },
 ];
