@@ -1,12 +1,13 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
-import { projects } from "@/content/portfolio";
+import { profile, projects } from "@/content/portfolio";
 
 type Props = { onSelect: (i: number) => void; onHover: (i: number | null) => void };
 
 export function Space({ onSelect, onHover }: Props) {
   const mount = useRef<HTMLDivElement>(null);
   const labels = useRef<(HTMLButtonElement | null)[]>([]);
+  const starLabel = useRef<HTMLDivElement>(null);
   const cb = useRef({ onSelect, onHover });
   cb.current = { onSelect, onHover };
 
@@ -94,6 +95,11 @@ export function Space({ onSelect, onHover }: Props) {
       camera.position.x += (target.x * 6 - camera.position.x) * 0.03;
       camera.position.y += (4 + target.y * 4 - camera.position.y) * 0.03;
       camera.lookAt(0, 0, 0);
+      camera.updateMatrixWorld();
+      if (starLabel.current) {
+        v.copy(camera.up).applyQuaternion(camera.quaternion).multiplyScalar(-3).project(camera);
+        starLabel.current.style.transform = `translate(${(v.x * 0.5 + 0.5) * el.clientWidth}px, ${(-v.y * 0.5 + 0.5) * el.clientHeight}px) translateX(-50%)`;
+      }
       ray.setFromCamera(mouse, camera);
       const hit = ray.intersectObjects(planets)[0];
       const h = hit ? (hit.object.userData as { i: number }).i : null;
@@ -114,6 +120,9 @@ export function Space({ onSelect, onHover }: Props) {
 
   return (
     <div ref={mount} className="absolute inset-0">
+      <div ref={starLabel} className="pointer-events-none absolute left-0 top-0 whitespace-nowrap font-display text-lg font-bold uppercase tracking-[0.3em] text-primary [text-shadow:0_0_12px_currentColor]">
+        {profile.starName}
+      </div>
       {projects.map((p, i) => (
         <button
           key={p.title}

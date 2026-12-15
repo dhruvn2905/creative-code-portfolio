@@ -1,6 +1,7 @@
 // ✏️ EDIT ME: all the text on your portfolio lives in this one file.
 export const profile = {
   name: "Dhruv Nalawade",
+  starName: "Dhruv Tara", // name shown under the star in the middle
   role: "Student & Robotics Intern",
   tagline: "I build machines that sense, think and move.",
   about:
