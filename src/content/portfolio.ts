@@ -8,8 +8,10 @@ export const profile = {
     "I'm a student fascinated by robotics, embedded systems and AI. As a robotics intern I work on motion control, sensors and getting real hardware to behave in the real world.",
   email: "dhruv.nalawade29@gmail.com",
   links: [
+    { label: "Amazon Builder Id", url: "https://builder.aws.com/community/@dhruv2905" }
     { label: "GitHub", url: "https://github.com/dhruvn2905" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/dhruv-nalawade-441939418/" },
+    { label: "Youtube", url: "https://www.youtube.com/@D-arts" },
   ],
   skills: ["C++", "Python", "Arduino", "Solid Edge", "Artist", "Badminton"],
 };
